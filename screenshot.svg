@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1200 900">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0, .st1 {
+        fill: #feca00;
+      }
+
+      .st2 {
+        font-size: 36px;
+      }
+
+      .st2, .st3 {
+        font-family: CourierNewPS-BoldMT, 'Courier New';
+        font-weight: 700;
+      }
+
+      .st2, .st3, .st1, .st4, .st5, .st6, .st7, .st8, .st9, .st10 {
+        isolation: isolate;
+      }
+
+      .st2, .st3, .st6, .st7, .st8, .st9, .st10 {
+        fill: #fff;
+      }
+
+      .st11 {
+        fill: #231f20;
+      }
+
+      .st3 {
+        font-size: 19px;
+      }
+
+      .st1 {
+        opacity: .7;
+      }
+
+      .st4 {
+        fill: #faaf40;
+        font-family: CourierNewPSMT, 'Courier New';
+        font-size: 16px;
+      }
+
+      .st5 {
+        fill: none;
+        opacity: .4;
+        stroke: #fff;
+        stroke-width: 2px;
+      }
+
+      .st6 {
+        opacity: .9;
+      }
+
+      .st7 {
+        opacity: 0;
+      }
+
+      .st8 {
+        opacity: .1;
+      }
+
+      .st9 {
+        opacity: .5;
+      }
+
+      .st10 {
+        opacity: .9;
+      }
+    </style>
+  </defs>
+  <rect class="st11" width="1200" height="900"/>
+  <rect class="st10" width="1200" height="64"/>
+  <rect class="st0" x="32" y="20" width="120" height="24" rx="4" ry="4"/>
+  <path class="st1" d="M910,22h40c5.5,0,10,4.5,10,10h0c0,5.5-4.5,10-10,10h-40c-5.5,0-10-4.5-10-10h0c0-5.5,4.5-10,10-10Z"/>
+  <path class="st1" d="M985,22h40c5.5,0,10,4.5,10,10h0c0,5.5-4.5,10-10,10h-40c-5.5,0-10-4.5-10-10h0c0-5.5,4.5-10,10-10Z"/>
+  <path class="st1" d="M1060,22h40c5.5,0,10,4.5,10,10h0c0,5.5-4.5,10-10,10h-40c-5.5,0-10-4.5-10-10h0c0-5.5,4.5-10,10-10Z"/>
+  <rect class="st6" x="100" y="130" width="500" height="40" rx="6" ry="6"/>
+  <rect class="st9" x="100" y="186" width="360" height="24" rx="4" ry="4"/>
+  <path class="st0" d="M122,230h96c12.2,0,22,9.8,22,22h0c0,12.2-9.8,22-22,22h-96c-12.2,0-22-9.8-22-22h0c0-12.2,9.8-22,22-22Z"/>
+  <path class="st5" d="M277,230h96c12.2,0,22,9.8,22,22h0c0,12.2-9.8,22-22,22h-96c-12.2,0-22-9.8-22-22h0c0-12.2,9.8-22,22-22Z"/>
+  <rect class="st7" x="32" y="360" width="360" height="220" rx="10" ry="10"/>
+  <rect class="st8" x="32" y="360" width="360" height="120" rx="10" ry="10"/>
+  <rect class="st7" x="420" y="360" width="360" height="220" rx="10" ry="10"/>
+  <rect class="st8" x="420" y="360" width="360" height="120" rx="10" ry="10"/>
+  <rect class="st7" x="808" y="360" width="360" height="220" rx="10" ry="10"/>
+  <rect class="st8" x="808" y="360" width="360" height="120" rx="10" ry="10"/>
+  <text class="st2" transform="translate(524.4 720)"><tspan x="0" y="0">DevCore</tspan></text>
+  <text class="st3" transform="translate(527.4 810)"><tspan x="0" y="0">by Mark Jafet</tspan></text>
+  <text class="st4" transform="translate(446.4 760)"><tspan x="0" y="0">Bootstrap 5 • jQuery • WordPress</tspan></text>
+</svg>
